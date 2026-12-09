@@ -1,0 +1,176 @@
+{
+  "identity": {
+    "name": "Dharan",
+    "barTitle": "DHARAN",
+    "terminalUser": "dharan",
+    "domain": "dharanshan.online",
+    "tagline": "full stack, web apps, design.",
+    "github": "dharan-ms",
+    "storagePrefix": "dharan"
+  },
+  "about": {
+    "bio": "I am a Full Stack Web Developer specializing in building complete, modern, and responsive web applications from start to finish. I handle both frontend (UI/UX design) and backend development, ensuring your website is fast, secure, scalable, and user-friendly. I create powerful digital solutions for businesses, startups, and personal brands that want a strong online presence.",
+    "extra": "Full Stack Developer · Open Source · Always learning"
+  },
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:dharanesh.rajms@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/dharan-ms"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/dharanesh-raj-028142384/"
+    },
+    {
+      "label": "X / Twitter",
+      "url": "https://x.com/shan_dharan"
+    },
+    {
+      "label": "Resume",
+      "url": "https://www.dharanesh.xyz/"
+    },
+    {
+      "label": "Book a call",
+      "url": "https://www.dharanesh.xyz/"
+    }
+  ],
+  "work": [
+    {
+      "when": "2026 – present",
+      "title": "Freelancer",
+      "org": "Independent",
+      "where": "Remote",
+      "desc": "Full stack web development and design for clients, startups, and personal brands."
+    }
+  ],
+  "projects": [
+    {
+      "name": "AuraInfinityLabs",
+      "tag": "Client · Full Stack",
+      "desc": "Client project for AuraInfinityLabs — a live production web presence.",
+      "long": "Client-facing website for AuraInfinityLabs, built as a complete modern web experience with a focus on speed, clarity, and a strong brand presence.",
+      "githubRepo": "",
+      "shots": [
+        "shots/aurainfinitylabs.jpg"
+      ],
+      "stack": [
+        "JavaScript",
+        "React",
+        "Web Design"
+      ],
+      "url": "https://www.aurainfinitylabs.com/"
+    },
+    {
+      "name": "zyyla",
+      "tag": "Personal · AI · UI",
+      "desc": "An AI-powered UI generator that converts natural language prompts into production-ready interfaces.",
+      "long": "Personal project: zyyla turns natural language prompts into production-ready UI. Built as a modern full-stack web app exploring AI-assisted design and frontend generation.",
+      "githubRepo": "zylaa-update",
+      "shots": [
+        "shots/zyyla.jpg"
+      ],
+      "stack": [
+        "TypeScript",
+        "React",
+        "AI"
+      ],
+      "url": "https://zyyla.netlify.app/"
+    },
+    {
+      "name": "Aura Studio",
+      "tag": "Personal · Studio",
+      "desc": "A studio site for showcasing creative and digital work.",
+      "long": "Aura Studio is a personal studio website presenting creative digital work with a polished, modern layout and smooth interaction.",
+      "githubRepo": "aura-studio-site",
+      "shots": [
+        "shots/aura-studio.jpg"
+      ],
+      "stack": [
+        "JavaScript",
+        "React",
+        "Vercel"
+      ],
+      "url": "https://dharanaura-studio.vercel.app/"
+    },
+    {
+      "name": "Recipe Finder",
+      "tag": "Personal · Web App",
+      "desc": "A recipe discovery web app for finding and exploring meals.",
+      "long": "Recipe Finder helps users search and explore recipes through a clean, responsive interface focused on speed and usability.",
+      "githubRepo": "recipe-finder",
+      "shots": [
+        "shots/recipe-finder.jpg"
+      ],
+      "stack": [
+        "JavaScript",
+        "React"
+      ],
+      "url": "https://recipefinder-jet.vercel.app/"
+    },
+    {
+      "name": "1AM TECH",
+      "tag": "Personal · 3D",
+      "desc": "An immersive 3D web experience combining futuristic UI/UX and interactive design.",
+      "long": "1AM TECH — an immersive 3D web experience combining futuristic UI/UX, interactive motion, and a strong visual identity.",
+      "githubRepo": "1am-tech-",
+      "shots": [
+        "shots/1am-tech.jpg"
+      ],
+      "stack": [
+        "JavaScript",
+        "3D",
+        "WebGL"
+      ],
+      "url": "https://1amdevsite.vercel.app/"
+    },
+    {
+      "name": "Random Design",
+      "tag": "Personal · Design",
+      "desc": "A collection of experimental UI and visual design explorations.",
+      "long": "Random Design is a playground of experimental UI, layout, and visual ideas — iterating quickly on modern web aesthetics.",
+      "githubRepo": "",
+      "more": true,
+      "shots": [
+        "shots/random-design.jpg"
+      ],
+      "stack": [
+        "JavaScript",
+        "CSS",
+        "Design"
+      ],
+      "url": "https://random-design.vercel.app/"
+    },
+    {
+      "name": "Pocketmoon",
+      "tag": "Personal · Web",
+      "desc": "A playful interactive web experience.",
+      "long": "Pocketmoon is a personal interactive web project with a distinctive visual style and lightweight frontend interactions.",
+      "githubRepo": "pocketmoon",
+      "more": true,
+      "shots": [
+        "shots/pocketmoon.jpg"
+      ],
+      "stack": [
+        "JavaScript",
+        "React"
+      ],
+      "url": "https://pocketmoon.vercel.app/"
+    }
+  ],
+  "talks": [],
+  "wallRepos": [],
+  "siteStack": [
+    {
+      "name": "Vanilla JS",
+      "via": "zero-build frontend"
+    },
+    {
+      "name": "Canvas 2D",
+      "via": "intro + contribution ink"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Started the static portfolio locally with python3 serve.py on port 8767 after confirming there is no package.json (npm install is not required). Verified both http://localhost:8767/ and http://localhost:8767/site/ return HTTP 200.",
+  "current_status": "Local dev server is running; intro and /site editor are available at localhost:8767."
+}

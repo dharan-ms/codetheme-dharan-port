@@ -1,0 +1,4 @@
+{
+  "summary": "Renamed the about section label and terminal command from about us to About Me in site/editor.js.",
+  "current_status": "About section now displays as About Me; refresh /site to see the change."
+}

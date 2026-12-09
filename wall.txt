@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#f4f2ec" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Pocketmoon" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="description" content="Pocketmoon — track your money with style." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <title>Pocketmoon · money diary</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+const CACHE = 'pocketmoon-v1';
+self.addEventListener('install', (e) => { self.skipWaiting(); });
+self.addEventListener('activate', (e) => {
+  e.waitUntil(
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())
+  );
+});
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET' || !req.url.startsWith(self.location.origin)) return;
+  e.respondWith(
+    fetch(req)
+      .then((res) => {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put(req, copy));
+        return res;
+      })
+      .catch(() => caches.match(req).then((r) => r || caches.match('./')))
+  );
+});
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍴</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+    <title>Recipe Finder</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+  color: var(--text);
+  position: relative;
+  z-index: 1;
+}
+.main {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+/* Page transition wrapper */
+.main > div {
+  animation: pageIn 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: perspective(1200px) rotateX(4deg) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1200px) rotateX(0deg) translateY(0);
+  }
+}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Website, App & Software Development | 1AM TECH</title>
+    <meta name="description" content="Turn ideas into digital reality with 1AM TECH. Websites, mobile apps, desktop software, SaaS, AI agents and white-label products." />
+    <link rel="canonical" href="/" />
+    <meta property="og:site_name" content="1AM TECH" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="/" />
+    <meta property="og:title" content="Website, App & Software Development | 1AM TECH" />
+    <meta property="og:description" content="Turn ideas into digital reality with 1AM TECH. Websites, mobile apps, desktop software, SaaS, AI agents and white-label products." />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/icon.png" type="image/png" sizes="512x512" />
+    <link rel="apple-touch-icon" href="/apple-icon.png" sizes="180x180" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","ProfessionalService"],"@id":"/#company","name":"1AM TECH","url":"/","email":"hello@1amtech.dev","description":"Websites, apps, games, AI agents and desktop software."},{"@type":"WebSite","@id":"/#website","name":"1AM TECH","url":"/","publisher":{"@id":"/#company"}}]}</script>
+    <script>
+      (() => {
+        if (location.hostname !== '4amtech.com') return;
+        const GA = 'G-TL1TC7Q0Q2', ADS = 'AW-18206635538';
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('set', { page_location: location.origin + '/', page_title: '1AM TECH', page_referrer: '', allow_google_signals: false, allow_ad_personalization_signals: false });
+        gtag('config', GA, { send_page_view: false }); gtag('config', ADS, { send_page_view: false });
+        gtag('event', 'page_view', { send_to: GA });
+        let tagged = false; const tag = () => { if (tagged) return; tagged = true; const s = document.createElement('script'); s.async = true; s.src = `https://www.googletagmanager.com/gtag/js?id=${GA}`; document.head.appendChild(s); };
+        addEventListener('4am-live', () => setTimeout(tag, 600), { once: true });
+        addEventListener('load', () => setTimeout(tag, 12000));
+        document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href]'); if (a && /(^|\.)wa\.me$|api\.whatsapp\.com$/.test(new URL(a.href, location.href).hostname)) gtag('event', 'whatsapp_click', { send_to: GA }); });
+      })();
+      window.trackLead = service => { if (!window.gtag) return;
+        gtag('event', 'conversion', { send_to: 'AW-18206635538/NmTaCMrZ0bgcEJLszOlD' }); gtag('event', 'generate_lead', { send_to: 'G-TL1TC7Q0Q2', service }); };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,300;9..144,500&display=swap" rel="stylesheet" />
+  </head>
+  <body class="dawn">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

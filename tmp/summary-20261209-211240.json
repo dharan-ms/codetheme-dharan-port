@@ -1,0 +1,4 @@
+{
+  "summary": "Noted that the original serve.py process was aborted during the restart for the /api/seen stub; confirmed the replacement server is still running and returning 200 on localhost:8767.",
+  "current_status": "Local portfolio server is up on http://localhost:8767/ after the clean/fix restart."
+}

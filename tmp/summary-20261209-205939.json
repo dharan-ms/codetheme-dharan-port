@@ -1,0 +1,4 @@
+{
+  "summary": "Added a Freelancer work entry (2026 – present) to portfolio.config.json and rebuilt site/content.json so the work/ section shows one role.",
+  "current_status": "Work section now has Freelancer @ Independent (Remote); refresh http://localhost:8767/site/#work to see it."
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced all template personal data with content scraped from https://www.dharanshan.online/ (and GitHub dharan-ms): updated portfolio.config.json, ran build-data.mjs, downloaded project covers, remapped github-snapshot/stack/months/wall, and fixed blueprint ABOUT tags.",
+  "current_status": "Portfolio now shows Dharan's identity, links, bio, and 7 live projects; local server on :8767 should reflect the new info after refresh."
+}

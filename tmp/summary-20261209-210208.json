@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the generated about/whoami wheel tile with the user’s portrait image by saving it to site/shots/about-us.png and wiring the about entry to use that src in editor.js.",
+  "current_status": "About us sidebar tile now shows the pixel portrait; refresh /site to see it."
+}

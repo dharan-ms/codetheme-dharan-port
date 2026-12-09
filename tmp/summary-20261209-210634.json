@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the generated work/ wheel tile with the user’s pixel character image by saving it as site/shots/work.png and pointing the work entry src to it in editor.js.",
+  "current_status": "work/ sidebar tile now uses the custom pixel illustration; refresh /site to see it."
+}

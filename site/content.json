@@ -1,0 +1,716 @@
+{
+ "owner": "dharan-ms",
+ "fetchedAt": "2026-12-09T15:29:36.259Z",
+ "about": {
+  "repo": "dharan-ms",
+  "lines": [
+   "# Dharan",
+   "",
+   "I am a Full Stack Web Developer specializing in building complete, modern, and responsive web applications from start to finish. I handle both frontend (UI/UX design) and backend development, ensuring your website is fast, secure, scalable, and user-friendly. I create powerful digital solutions for businesses, startups, and personal brands that want a strong online presence.",
+   "",
+   "Full Stack Developer · Open Source · Always learning",
+   "",
+   "[GitHub](https://github.com/dharan-ms)",
+   "[LinkedIn](https://www.linkedin.com/in/dharanesh-raj-028142384/)",
+   "[X / Twitter](https://x.com/shan_dharan)",
+   "[Resume](https://www.dharanesh.xyz/)",
+   "[Book a call](https://www.dharanesh.xyz/)"
+  ]
+ },
+ "projects": [
+  {
+   "repo": "aurainfinitylabs",
+   "url": "https://www.aurainfinitylabs.com/",
+   "description": "Client project for AuraInfinityLabs — a live production web presence.",
+   "tag": "Client · Full Stack",
+   "stars": null,
+   "language": "JavaScript",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "stack": [
+    "JavaScript",
+    "React",
+    "Web Design"
+   ],
+   "images": [
+    {
+     "file": "shots/aurainfinitylabs.jpg",
+     "source": "shots/aurainfinitylabs.jpg",
+     "alt": "AuraInfinityLabs screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# AuraInfinityLabs",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Client project for AuraInfinityLabs — a live production web presence.",
+    "",
+    "Client-facing website for AuraInfinityLabs, built as a complete modern web",
+    "experience with a focus on speed, clarity, and a strong brand presence.",
+    "",
+    "Built with JavaScript · React · Web Design",
+    "",
+    "[Visit](https://www.aurainfinitylabs.com/)"
+   ]
+  },
+  {
+   "repo": "zyyla",
+   "url": "https://zyyla.netlify.app/",
+   "description": "An AI-powered UI generator that converts natural language prompts into production-ready interfaces.",
+   "tag": "Personal · AI · UI",
+   "stars": null,
+   "language": "TypeScript",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": "https://github.com/zylaa-update",
+   "stack": [
+    "TypeScript",
+    "React",
+    "AI"
+   ],
+   "images": [
+    {
+     "file": "shots/zyyla.jpg",
+     "source": "shots/zyyla.jpg",
+     "alt": "zyyla screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# zyyla",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### An AI-powered UI generator that converts natural language prompts into production-ready interfaces.",
+    "",
+    "Personal project: zyyla turns natural language prompts into production-ready",
+    "UI. Built as a modern full-stack web app exploring AI-assisted design and",
+    "frontend generation.",
+    "",
+    "Built with TypeScript · React · AI",
+    "",
+    "[Visit](https://zyyla.netlify.app/)"
+   ]
+  },
+  {
+   "repo": "aura-studio",
+   "url": "https://dharanaura-studio.vercel.app/",
+   "description": "A studio site for showcasing creative and digital work.",
+   "tag": "Personal · Studio",
+   "stars": null,
+   "language": "JavaScript",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": "https://github.com/aura-studio-site",
+   "stack": [
+    "JavaScript",
+    "React",
+    "Vercel"
+   ],
+   "images": [
+    {
+     "file": "shots/aura-studio.jpg",
+     "source": "shots/aura-studio.jpg",
+     "alt": "Aura Studio screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Aura Studio",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### A studio site for showcasing creative and digital work.",
+    "",
+    "Aura Studio is a personal studio website presenting creative digital work",
+    "with a polished, modern layout and smooth interaction.",
+    "",
+    "Built with JavaScript · React · Vercel",
+    "",
+    "[Visit](https://dharanaura-studio.vercel.app/)"
+   ]
+  },
+  {
+   "repo": "recipe-finder",
+   "url": "https://recipefinder-jet.vercel.app/",
+   "description": "A recipe discovery web app for finding and exploring meals.",
+   "tag": "Personal · Web App",
+   "stars": null,
+   "language": "JavaScript",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": "https://github.com/recipe-finder",
+   "stack": [
+    "JavaScript",
+    "React"
+   ],
+   "images": [
+    {
+     "file": "shots/recipe-finder.jpg",
+     "source": "shots/recipe-finder.jpg",
+     "alt": "Recipe Finder screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Recipe Finder",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### A recipe discovery web app for finding and exploring meals.",
+    "",
+    "Recipe Finder helps users search and explore recipes through a clean,",
+    "responsive interface focused on speed and usability.",
+    "",
+    "Built with JavaScript · React",
+    "",
+    "[Visit](https://recipefinder-jet.vercel.app/)"
+   ]
+  },
+  {
+   "repo": "1am-tech",
+   "url": "https://1amdevsite.vercel.app/",
+   "description": "An immersive 3D web experience combining futuristic UI/UX and interactive design.",
+   "tag": "Personal · 3D",
+   "stars": null,
+   "language": "JavaScript",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": "https://github.com/1am-tech-",
+   "stack": [
+    "JavaScript",
+    "3D",
+    "WebGL"
+   ],
+   "images": [
+    {
+     "file": "shots/1am-tech.jpg",
+     "source": "shots/1am-tech.jpg",
+     "alt": "1AM TECH screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# 1AM TECH",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### An immersive 3D web experience combining futuristic UI/UX and interactive design.",
+    "",
+    "1AM TECH — an immersive 3D web experience combining futuristic UI/UX,",
+    "interactive motion, and a strong visual identity.",
+    "",
+    "Built with JavaScript · 3D · WebGL",
+    "",
+    "[Visit](https://1amdevsite.vercel.app/)"
+   ]
+  },
+  {
+   "repo": "random-design",
+   "url": "https://random-design.vercel.app/",
+   "description": "A collection of experimental UI and visual design explorations.",
+   "tag": "Personal · Design",
+   "stars": null,
+   "language": "JavaScript",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "stack": [
+    "JavaScript",
+    "CSS",
+    "Design"
+   ],
+   "images": [
+    {
+     "file": "shots/random-design.jpg",
+     "source": "shots/random-design.jpg",
+     "alt": "Random Design screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Random Design",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### A collection of experimental UI and visual design explorations.",
+    "",
+    "Random Design is a playground of experimental UI, layout, and visual ideas —",
+    "iterating quickly on modern web aesthetics.",
+    "",
+    "Built with JavaScript · CSS · Design",
+    "",
+    "[Visit](https://random-design.vercel.app/)"
+   ]
+  },
+  {
+   "repo": "pocketmoon",
+   "url": "https://pocketmoon.vercel.app/",
+   "description": "A playful interactive web experience.",
+   "tag": "Personal · Web",
+   "stars": null,
+   "language": "JavaScript",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": "https://github.com/pocketmoon",
+   "stack": [
+    "JavaScript",
+    "React"
+   ],
+   "images": [
+    {
+     "file": "shots/pocketmoon.jpg",
+     "source": "shots/pocketmoon.jpg",
+     "alt": "Pocketmoon screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Pocketmoon",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### A playful interactive web experience.",
+    "",
+    "Pocketmoon is a personal interactive web project with a distinctive visual",
+    "style and lightweight frontend interactions.",
+    "",
+    "Built with JavaScript · React",
+    "",
+    "[Visit](https://pocketmoon.vercel.app/)"
+   ]
+  }
+ ],
+ "palettes": [
+  {
+   "name": "Blackmoney",
+   "description": "Warm paper on near-black",
+   "light": false,
+   "bg": "#0b0b0a",
+   "fg": "#ebe6db",
+   "accent": "#e7c58a",
+   "kinds": {
+    "keyword": "#7fd1a0",
+    "string": "#e6c37a",
+    "number": "#f0885b",
+    "function": "#8fd0ee",
+    "type": "#c9a0e8",
+    "comment": "#7a766a",
+    "text": "#ebe6db",
+    "ident": "#cbe0c9",
+    "member": "#8fd0ee",
+    "punct": "#86837d"
+   },
+   "cursorline": "#11110f",
+   "ansi": [
+    "#0b0b0a",
+    "#7fd1a0",
+    "#e6c37a",
+    "#f0885b",
+    "#8fd0ee",
+    "#c9a0e8",
+    "#e7c58a",
+    "#ebe6db",
+    "#7a766a",
+    "#7fd1a0",
+    "#e6c37a",
+    "#f0885b",
+    "#8fd0ee",
+    "#c9a0e8",
+    "#e7c58a",
+    "#ebe6db"
+   ],
+   "color1": "#7fd1a0"
+  },
+  {
+   "name": "Paper",
+   "description": "Light, ink on cream",
+   "light": true,
+   "bg": "#f6f2e9",
+   "fg": "#1d1c1a",
+   "accent": "#b4532a",
+   "kinds": {
+    "keyword": "#2f6f4f",
+    "string": "#8a5a1a",
+    "number": "#b4532a",
+    "function": "#2c5d8a",
+    "type": "#5a4a8a",
+    "comment": "#8c887c",
+    "text": "#1d1c1a",
+    "ident": "#22352a",
+    "member": "#2c5d8a",
+    "punct": "#7f7c77"
+   },
+   "cursorline": "#ece8e0",
+   "ansi": [
+    "#f6f2e9",
+    "#2f6f4f",
+    "#8a5a1a",
+    "#b4532a",
+    "#2c5d8a",
+    "#5a4a8a",
+    "#b4532a",
+    "#1d1c1a",
+    "#8c887c",
+    "#2f6f4f",
+    "#8a5a1a",
+    "#b4532a",
+    "#2c5d8a",
+    "#5a4a8a",
+    "#b4532a",
+    "#1d1c1a"
+   ],
+   "color1": "#2f6f4f"
+  },
+  {
+   "name": "Sora",
+   "description": "Cool steel and teal",
+   "light": false,
+   "bg": "#0b1015",
+   "fg": "#d9e4ee",
+   "accent": "#4cc9f0",
+   "kinds": {
+    "keyword": "#4cc9f0",
+    "string": "#a9d6e5",
+    "number": "#ffa94d",
+    "function": "#9fb4ff",
+    "type": "#6ee7b7",
+    "comment": "#56687a",
+    "text": "#d9e4ee",
+    "ident": "#afdcef",
+    "member": "#9fb4ff",
+    "punct": "#7c858c"
+   },
+   "cursorline": "#111820",
+   "ansi": [
+    "#0b1015",
+    "#4cc9f0",
+    "#a9d6e5",
+    "#ffa94d",
+    "#9fb4ff",
+    "#6ee7b7",
+    "#4cc9f0",
+    "#d9e4ee",
+    "#56687a",
+    "#4cc9f0",
+    "#a9d6e5",
+    "#ffa94d",
+    "#9fb4ff",
+    "#6ee7b7",
+    "#4cc9f0",
+    "#d9e4ee"
+   ],
+   "color1": "#4cc9f0"
+  },
+  {
+   "name": "Circuit",
+   "description": "Board green, phosphor on black",
+   "light": false,
+   "bg": "#07110c",
+   "fg": "#d3f0dd",
+   "accent": "#3ddc84",
+   "kinds": {
+    "keyword": "#3ddc84",
+    "string": "#ffd166",
+    "number": "#ff8f70",
+    "function": "#59c3f0",
+    "type": "#c792ea",
+    "comment": "#4d6b5a",
+    "text": "#d3f0dd",
+    "ident": "#a6eac2",
+    "member": "#59c3f0",
+    "punct": "#778c7f"
+   },
+   "cursorline": "#0b1a12",
+   "ansi": [
+    "#07110c",
+    "#3ddc84",
+    "#ffd166",
+    "#ff8f70",
+    "#59c3f0",
+    "#c792ea",
+    "#3ddc84",
+    "#d3f0dd",
+    "#4d6b5a",
+    "#3ddc84",
+    "#ffd166",
+    "#ff8f70",
+    "#59c3f0",
+    "#c792ea",
+    "#3ddc84",
+    "#d3f0dd"
+   ],
+   "color1": "#3ddc84"
+  },
+  {
+   "name": "Amber",
+   "description": "Warm amber on ink",
+   "light": false,
+   "bg": "#0e0c08",
+   "fg": "#f1e6cc",
+   "accent": "#f7931a",
+   "kinds": {
+    "keyword": "#f7931a",
+    "string": "#e8d9a0",
+    "number": "#ff7a59",
+    "function": "#ffcf6b",
+    "type": "#9ad1d4",
+    "comment": "#7a6a4a",
+    "text": "#f1e6cc",
+    "ident": "#f3cd97",
+    "member": "#ffcf6b",
+    "punct": "#8b8474"
+   },
+   "cursorline": "#15120c",
+   "ansi": [
+    "#0e0c08",
+    "#f7931a",
+    "#e8d9a0",
+    "#ff7a59",
+    "#ffcf6b",
+    "#9ad1d4",
+    "#f7931a",
+    "#f1e6cc",
+    "#7a6a4a",
+    "#f7931a",
+    "#e8d9a0",
+    "#ff7a59",
+    "#ffcf6b",
+    "#9ad1d4",
+    "#f7931a",
+    "#f1e6cc"
+   ],
+   "color1": "#f7931a"
+  },
+  {
+   "name": "Indigo",
+   "description": "Violet on deep indigo",
+   "light": false,
+   "bg": "#0d0b14",
+   "fg": "#e2dcf2",
+   "accent": "#a97bff",
+   "kinds": {
+    "keyword": "#a97bff",
+    "string": "#c7b8f0",
+    "number": "#ff9ecb",
+    "function": "#8fb2ff",
+    "type": "#7ad9d0",
+    "comment": "#665f80",
+    "text": "#e2dcf2",
+    "ident": "#d1bff6",
+    "member": "#8fb2ff",
+    "punct": "#827e8e"
+   },
+   "cursorline": "#14111e",
+   "ansi": [
+    "#0d0b14",
+    "#a97bff",
+    "#c7b8f0",
+    "#ff9ecb",
+    "#8fb2ff",
+    "#7ad9d0",
+    "#a97bff",
+    "#e2dcf2",
+    "#665f80",
+    "#a97bff",
+    "#c7b8f0",
+    "#ff9ecb",
+    "#8fb2ff",
+    "#7ad9d0",
+    "#a97bff",
+    "#e2dcf2"
+   ],
+   "color1": "#a97bff"
+  },
+  {
+   "name": "Crimson",
+   "description": "Warm terracotta and charcoal",
+   "light": false,
+   "bg": "#140a0a",
+   "fg": "#f4e3d0",
+   "accent": "#ff8f1f",
+   "kinds": {
+    "keyword": "#ff8f1f",
+    "string": "#e8c39e",
+    "number": "#ffd27a",
+    "function": "#7fd1c8",
+    "type": "#e08a96",
+    "comment": "#7a5a52",
+    "text": "#f4e3d0",
+    "ident": "#f7ca9b",
+    "member": "#7fd1c8",
+    "punct": "#8f8177"
+   },
+   "cursorline": "#1e0f0f",
+   "ansi": [
+    "#140a0a",
+    "#ff8f1f",
+    "#e8c39e",
+    "#ffd27a",
+    "#7fd1c8",
+    "#e08a96",
+    "#ff8f1f",
+    "#f4e3d0",
+    "#7a5a52",
+    "#ff8f1f",
+    "#e8c39e",
+    "#ffd27a",
+    "#7fd1c8",
+    "#e08a96",
+    "#ff8f1f",
+    "#f4e3d0"
+   ],
+   "color1": "#ff8f1f"
+  },
+  {
+   "name": "Slate",
+   "description": "Neutral graphite",
+   "light": false,
+   "bg": "#111214",
+   "fg": "#d6d8dc",
+   "accent": "#9aa5b1",
+   "kinds": {
+    "keyword": "#9ab0c4",
+    "string": "#b9c4b0",
+    "number": "#d3a37a",
+    "function": "#c4b8d6",
+    "type": "#a3c4c0",
+    "comment": "#666b73",
+    "text": "#d6d8dc",
+    "ident": "#c4ccd5",
+    "member": "#c4b8d6",
+    "punct": "#7d7f82"
+   },
+   "cursorline": "#1a1b1e",
+   "ansi": [
+    "#111214",
+    "#9ab0c4",
+    "#b9c4b0",
+    "#d3a37a",
+    "#c4b8d6",
+    "#a3c4c0",
+    "#9aa5b1",
+    "#d6d8dc",
+    "#666b73",
+    "#9ab0c4",
+    "#b9c4b0",
+    "#d3a37a",
+    "#c4b8d6",
+    "#a3c4c0",
+    "#9aa5b1",
+    "#d6d8dc"
+   ],
+   "color1": "#9ab0c4"
+  }
+ ],
+ "themeStats": {},
+ "themeThumbs": {
+  "blackmoney": "assets/themes/blackmoney.svg",
+  "paper": "assets/themes/paper.svg",
+  "sora": "assets/themes/sora.svg",
+  "circuit": "assets/themes/circuit.svg",
+  "amber": "assets/themes/amber.svg",
+  "indigo": "assets/themes/indigo.svg",
+  "crimson": "assets/themes/crimson.svg",
+  "slate": "assets/themes/slate.svg"
+ },
+ "work": [
+  {
+   "when": "2026 – present",
+   "title": "Freelancer",
+   "org": "Independent",
+   "where": "Remote",
+   "desc": "Full stack web development and design for clients, startups, and personal brands."
+  }
+ ],
+ "talks": [],
+ "links": [
+  {
+   "label": "Email",
+   "url": "mailto:dharanesh.rajms@gmail.com"
+  },
+  {
+   "label": "GitHub",
+   "url": "https://github.com/dharan-ms"
+  },
+  {
+   "label": "LinkedIn",
+   "url": "https://www.linkedin.com/in/dharanesh-raj-028142384/"
+  },
+  {
+   "label": "X / Twitter",
+   "url": "https://x.com/shan_dharan"
+  },
+  {
+   "label": "Resume",
+   "url": "https://www.dharanesh.xyz/"
+  },
+  {
+   "label": "Book a call",
+   "url": "https://www.dharanesh.xyz/"
+  }
+ ],
+ "more": [
+  "random-design",
+  "pocketmoon"
+ ]
+}

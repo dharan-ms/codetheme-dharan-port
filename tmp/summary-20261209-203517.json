@@ -1,0 +1,4 @@
+{
+  "summary": "Clarified for the user that the local server is already running at http://localhost:8767/ and that npm install is not needed for this static Python-served site.",
+  "current_status": "Local portfolio server still up on port 8767; awaiting user to open it in the browser."
+}

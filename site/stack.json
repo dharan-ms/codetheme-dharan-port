@@ -1,0 +1,152 @@
+{
+ "fetchedAt": "2026-12-09T15:17:25Z",
+ "owner": "dharan-ms",
+ "repos": 40,
+ "languages": [
+  {
+   "name": "JavaScript",
+   "bytes": 1555012,
+   "repos": 32,
+   "share": 0.3241,
+   "icon": null
+  },
+  {
+   "name": "HTML",
+   "bytes": 1526641,
+   "repos": 37,
+   "share": 0.3182,
+   "icon": null
+  },
+  {
+   "name": "TypeScript",
+   "bytes": 966542,
+   "repos": 8,
+   "share": 0.2015,
+   "icon": null
+  },
+  {
+   "name": "CSS",
+   "bytes": 709891,
+   "repos": 33,
+   "share": 0.148,
+   "icon": null
+  },
+  {
+   "name": "Java",
+   "bytes": 19840,
+   "repos": 4,
+   "share": 0.0041,
+   "icon": null
+  },
+  {
+   "name": "Swift",
+   "bytes": 11780,
+   "repos": 3,
+   "share": 0.0025,
+   "icon": null
+  },
+  {
+   "name": "PLpgSQL",
+   "bytes": 8141,
+   "repos": 1,
+   "share": 0.0017,
+   "icon": null
+  }
+ ],
+ "tools": [
+  {
+   "name": "JavaScript",
+   "repos": 6,
+   "via": [
+    "projects"
+   ],
+   "icon": null
+  },
+  {
+   "name": "React",
+   "repos": 5,
+   "via": [
+    "projects"
+   ],
+   "icon": null
+  },
+  {
+   "name": "Web Design",
+   "repos": 1,
+   "via": [
+    "projects"
+   ],
+   "icon": null
+  },
+  {
+   "name": "TypeScript",
+   "repos": 1,
+   "via": [
+    "projects"
+   ],
+   "icon": null
+  },
+  {
+   "name": "AI",
+   "repos": 1,
+   "via": [
+    "projects"
+   ],
+   "icon": null
+  },
+  {
+   "name": "Vercel",
+   "repos": 1,
+   "via": [
+    "projects"
+   ],
+   "icon": null
+  },
+  {
+   "name": "3D",
+   "repos": 1,
+   "via": [
+    "projects"
+   ],
+   "icon": null
+  },
+  {
+   "name": "WebGL",
+   "repos": 1,
+   "via": [
+    "projects"
+   ],
+   "icon": null
+  },
+  {
+   "name": "CSS",
+   "repos": 1,
+   "via": [
+    "projects"
+   ],
+   "icon": null
+  },
+  {
+   "name": "Design",
+   "repos": 1,
+   "via": [
+    "projects"
+   ],
+   "icon": null
+  }
+ ],
+ "ai": [],
+ "site": [
+  {
+   "name": "Vanilla JS",
+   "via": "zero-build frontend",
+   "icon": null
+  },
+  {
+   "name": "Canvas 2D",
+   "via": "intro + contribution ink",
+   "icon": null
+  }
+ ],
+ "source": "GitHub languages API + project stacks (public REST)"
+}

@@ -1,0 +1,173 @@
+{
+ "from": "2026-01-01",
+ "to": "2026-12-09",
+ "fetchedAt": "2026-12-09T15:17:25Z",
+ "scope": "Sample monthly commits remapped to dharan-ms projects",
+ "months": [
+  {
+   "month": "2026-01",
+   "top": [
+    {
+     "repo": "aurainfinitylabs",
+     "owner": "dharan-ms",
+     "commits": 12
+    },
+    {
+     "repo": "zylaa-update",
+     "owner": "dharan-ms",
+     "commits": 4
+    }
+   ]
+  },
+  {
+   "month": "2026-02",
+   "top": [
+    {
+     "repo": "zylaa-update",
+     "owner": "dharan-ms",
+     "commits": 19
+    },
+    {
+     "repo": "aura-studio-site",
+     "owner": "dharan-ms",
+     "commits": 9
+    }
+   ]
+  },
+  {
+   "month": "2026-03",
+   "top": [
+    {
+     "repo": "aura-studio-site",
+     "owner": "dharan-ms",
+     "commits": 26
+    },
+    {
+     "repo": "recipe-finder",
+     "owner": "dharan-ms",
+     "commits": 14
+    }
+   ]
+  },
+  {
+   "month": "2026-04",
+   "top": [
+    {
+     "repo": "recipe-finder",
+     "owner": "dharan-ms",
+     "commits": 33
+    },
+    {
+     "repo": "1am-tech-",
+     "owner": "dharan-ms",
+     "commits": 5
+    }
+   ]
+  },
+  {
+   "month": "2026-05",
+   "top": [
+    {
+     "repo": "1am-tech-",
+     "owner": "dharan-ms",
+     "commits": 17
+    },
+    {
+     "repo": "pocketmoon",
+     "owner": "dharan-ms",
+     "commits": 10
+    }
+   ]
+  },
+  {
+   "month": "2026-06",
+   "top": [
+    {
+     "repo": "pocketmoon",
+     "owner": "dharan-ms",
+     "commits": 24
+    },
+    {
+     "repo": "aurainfinitylabs",
+     "owner": "dharan-ms",
+     "commits": 15
+    }
+   ]
+  },
+  {
+   "month": "2026-07",
+   "top": [
+    {
+     "repo": "aurainfinitylabs",
+     "owner": "dharan-ms",
+     "commits": 31
+    },
+    {
+     "repo": "zylaa-update",
+     "owner": "dharan-ms",
+     "commits": 6
+    }
+   ]
+  },
+  {
+   "month": "2026-08",
+   "top": [
+    {
+     "repo": "zylaa-update",
+     "owner": "dharan-ms",
+     "commits": 15
+    },
+    {
+     "repo": "aura-studio-site",
+     "owner": "dharan-ms",
+     "commits": 11
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "top": [
+    {
+     "repo": "aura-studio-site",
+     "owner": "dharan-ms",
+     "commits": 22
+    },
+    {
+     "repo": "recipe-finder",
+     "owner": "dharan-ms",
+     "commits": 16
+    }
+   ]
+  },
+  {
+   "month": "2026-10",
+   "top": [
+    {
+     "repo": "recipe-finder",
+     "owner": "dharan-ms",
+     "commits": 29
+    },
+    {
+     "repo": "1am-tech-",
+     "owner": "dharan-ms",
+     "commits": 7
+    }
+   ]
+  },
+  {
+   "month": "2026-11",
+   "top": [
+    {
+     "repo": "1am-tech-",
+     "owner": "dharan-ms",
+     "commits": 13
+    },
+    {
+     "repo": "pocketmoon",
+     "owner": "dharan-ms",
+     "commits": 12
+    }
+   ]
+  }
+ ]
+}

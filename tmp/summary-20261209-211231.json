@@ -1,0 +1,4 @@
+{
+  "summary": "Cleaned runtime issues: fixed more/ null month.slice crash, null-safe project/stack/talks paths, replaced hardcoded ALBY/SINCE template bar values with live work/talks data, removed unused project SVGs, and stubbed /api/seen as 204 in serve.py. Verified all site sections with zero console errors.",
+  "current_status": "Local site runs cleanly on :8767; About/work/talks/stack/more/projects navigate without JS errors."
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the generated talks/ wheel tile with the user’s pixel illustration by saving it as site/shots/talks.png and pointing the talks entry src to it in editor.js.",
+  "current_status": "talks/ sidebar tile now uses the custom pixel illustration; refresh /site to see it."
+}

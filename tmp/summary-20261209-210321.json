@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the generated stack/ wheel tile with the user’s developer illustration by saving it as site/shots/stack.jpg and pointing the stack entry src to it in editor.js.",
+  "current_status": "stack/ sidebar tile now uses the custom illustration; refresh /site to see it."
+}
